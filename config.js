@@ -5,6 +5,7 @@ const CONFIG = {
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     // { id: "kim123", name: "원작 소설 찾기" },
     { id: "imzero281", name: "옷씨" },
+    { id: "iyun31013-crypto", name: "BOX:Best" },
   ],
   // 내가 고른 장르별 인생영화와 나의 평가(보드의 "장르별 인생영화", 상세의 "나의 평가"에서 씀)
   // 한 편 = { id: TMDB 영화 번호, genre: 내가 붙인 장르, myRating: 내 별점(0.5~5), review: 나의 한 줄 평 }
